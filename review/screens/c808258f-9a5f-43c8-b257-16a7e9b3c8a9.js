@@ -1,0 +1,144 @@
+var content='<div class="ui-page " deviceName="iphone16promax" deviceType="mobile" deviceWidth="440" deviceHeight="956">\
+    <div id="t-f39803f7-df02-4169-93eb-7547fb8c961a" class="template growth-both devMobile devIOS iphone-device canvas firer commentable non-processed" alignment="left" name="Template 1"width="440" height="956">\
+    <div id="backgroundBox"><div class="colorLayer"></div><div class="imageLayer"></div></div>\
+    <div id="alignmentBox">\
+      <link type="text/css" rel="stylesheet" href="./review/templates/f39803f7-df02-4169-93eb-7547fb8c961a/style-1760485893307.css" />\
+      <div class="freeLayout">\
+      </div>\
+\
+      </div>\
+      <div id="loadMark"></div>\
+    </div>\
+    <div id="s-c808258f-9a5f-43c8-b257-16a7e9b3c8a9" class="screen growth-vertical devMobile devIOS iphone-device canvas PORTRAIT firer ie-background commentable non-processed" alignment="left" name="Onboarding Q3 (Location Logs Visbility)"width="440" height="956">\
+    <div id="backgroundBox"><div class="colorLayer"></div><div class="imageLayer"></div></div>\
+    <div id="alignmentBox">\
+      <link type="text/css" rel="stylesheet" href="./review/screens/c808258f-9a5f-43c8-b257-16a7e9b3c8a9/style-1760485893307.css" />\
+      <link type="text/css" rel="stylesheet" href="./review/screens/c808258f-9a5f-43c8-b257-16a7e9b3c8a9/fonts-1760485893307.css" />\
+      <div class="freeLayout">\
+      <div id="s-Group_14" class="group firer ie-background commentable non-processed" customid="Progress bar" datasizewidth="523.00px" datasizeheight="32.00px" >\
+        <div id="s-Rectangle_4" class="rectangle manualfit firer commentable non-processed" customid="BG"   datasizewidth="364.00px" datasizeheight="5.00px" datasizewidthpx="364.0000000000003" datasizeheightpx="5.0" dataX="38.00" dataY="100.00" >\
+          <div class="backgroundLayer">\
+            <div class="colorLayer"></div>\
+            <div class="imageLayer"></div>\
+          </div>\
+          <div class="borderLayer">\
+            <div class="paddingLayer">\
+              <div class="content">\
+                <div class="valign">\
+                  <span id="rtr-s-Rectangle_4_0"></span>\
+                </div>\
+              </div>\
+            </div>\
+          </div>\
+        </div>\
+        <div id="s-Rectangle_5" class="rectangle manualfit firer commentable non-processed" customid="Progress indicator"   datasizewidth="224.00px" datasizeheight="5.00px" datasizewidthpx="223.99999999999994" datasizeheightpx="5.0" dataX="38.00" dataY="100.00" >\
+          <div class="backgroundLayer">\
+            <div class="colorLayer"></div>\
+            <div class="imageLayer"></div>\
+          </div>\
+          <div class="borderLayer">\
+            <div class="paddingLayer">\
+              <div class="content">\
+                <div class="valign">\
+                  <span id="rtr-s-Rectangle_5_0"></span>\
+                </div>\
+              </div>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+\
+      <div id="s-Text_1" class="richtext manualfit firer ie-background commentable non-processed" customid="Question 3 of 4"   datasizewidth="112.75px" datasizeheight="21.00px" dataX="38.00" dataY="135.00" >\
+        <div class="backgroundLayer">\
+          <div class="colorLayer"></div>\
+          <div class="imageLayer"></div>\
+        </div>\
+        <div class="borderLayer">\
+          <div class="paddingLayer">\
+            <div class="content">\
+              <div class="valign">\
+                <span id="rtr-s-Text_1_0">Question 3 of 4</span>\
+              </div>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+      <div id="s-Text_2" class="richtext manualfit firer ie-background commentable non-processed" customid="How far back should locat"   datasizewidth="363.38px" datasizeheight="114.00px" dataX="38.00" dataY="179.00" >\
+        <div class="backgroundLayer">\
+          <div class="colorLayer"></div>\
+          <div class="imageLayer"></div>\
+        </div>\
+        <div class="borderLayer">\
+          <div class="paddingLayer">\
+            <div class="content">\
+              <div class="valign">\
+                <span id="rtr-s-Text_2_0">How far back should location logs be visible to the caregiver?</span>\
+              </div>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+      <div id="s-Path_7" class="path firer commentable non-processed" customid="Arrow right"   datasizewidth="16.64px" datasizeheight="18.63px" dataX="324.00" dataY="782.68"  >\
+        <div class="borderLayer">\
+        	<div class="imageViewport">\
+          	<?xml version="1.0" encoding="UTF-8"?>\
+          	<svg xmlns="http://www.w3.org/2000/svg" width="16.63774061203003" height="18.631800651550293" viewBox="324.0 782.6840996742249 16.63774061203003 18.631800651550293" preserveAspectRatio="none">\
+          	  <g>\
+          	    <defs>\
+          	      <path id="s-Path_7-c8082" d="M340.63774061203003 792.006013567832 C340.63774061203003 791.6335634038313 340.5234389305115 791.2732772400493 340.3212389945984 791.0089409498302 L334.54684019088745 783.116551910671 C334.3183398246765 782.8162404464235 334.0810399055481 782.6840996742249 333.8349394798279 782.6840996742249 C333.2724394798279 782.6840996742249 332.86813974380493 783.2246644809806 332.86813974380493 783.9574555545852 C332.86813974380493 784.3418644219726 332.98243951797485 784.6662034363732 333.1582398414612 784.9064580823534 L335.1357398033142 787.6454084929063 L337.6845393180847 790.828797216203 L335.6455397605896 790.6605463606295 L324.9931597709656 790.6605463606295 C324.4042897224426 790.6605463606295 324.0 791.2131389547852 324.0 792.006013567832 C324.0 792.7868597417429 324.4042897224426 793.3394536393705 324.9931597709656 793.3394536393705 L335.6455397605896 793.3394536393705 L337.6845393180847 793.171201480325 L335.1357398033142 796.3545915070937 L333.1582398414612 799.0936370710988 C332.98243951797485 799.3337809219635 332.86813974380493 799.658121239836 332.86813974380493 800.0425985395007 C332.86813974380493 800.7753348672834 333.2724394798279 801.3159003257751 333.8349394798279 801.3159003257751 C334.0810399055481 801.3159003257751 334.3183398246765 801.1838664382763 334.5293402671814 800.907501708921 L340.3212389945984 792.9910590501698 C340.5234389305115 792.7268583210333 340.63774061203003 792.3664352926967 340.63774061203003 792.006013567832 Z "></path>\
+          	    </defs>\
+          	    <g style="mix-blend-mode:normal">\
+          	      <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#s-Path_7-c8082" fill="#FFFFFF" fill-opacity="1.0"></use>\
+          	    </g>\
+          	  </g>\
+          	</svg>\
+\
+          </div>\
+        </div>\
+      </div>\
+      <div id="s-Category_3" class="dropdown firer commentable non-processed" customid="Rounded select list"    datasizewidth="363.38px" datasizeheight="38.00px" dataX="38.31" dataY="328.00"  tabindex="-1"><div class="backgroundLayer">\
+        <div class="colorLayer"></div>\
+        <div class="imageLayer"></div>\
+      </div><div class="borderLayer"><div class="paddingLayer"><div class="content icon"><div class="valign"><div class="value">Events within 30 days</div></div></div></div></div><select id="s-Category_3-options" class="s-c808258f-9a5f-43c8-b257-16a7e9b3c8a9 dropdown-options" ><option selected="selected" class="option">Events within 30 days</option>\
+      <option  class="option">Events within 6 months</option>\
+      <option  class="option">Events within one year</option>\
+      <option  class="option">Other</option>\
+      <option  class="option">Never</option></select></div>\
+      <div id="s-Button_1" class="button multiline manualfit firer commentable non-processed" customid="Medium button"   datasizewidth="318.00px" datasizeheight="55.99px" dataX="61.00" dataY="766.00" >\
+        <div class="backgroundLayer">\
+          <div class="colorLayer"></div>\
+          <div class="imageLayer"></div>\
+        </div>\
+        <div class="borderLayer">\
+          <div class="paddingLayer">\
+            <div class="content">\
+              <div class="valign">\
+                <span id="rtr-s-Button_1_0">Next Question</span>\
+              </div>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+      <div id="s-Button_2" class="button multiline manualfit firer ie-background commentable non-processed" customid="Medium button"   datasizewidth="320.00px" datasizeheight="57.99px" dataX="61.00" dataY="839.00" >\
+        <div class="backgroundLayer">\
+          <div class="colorLayer"></div>\
+          <div class="imageLayer"></div>\
+        </div>\
+        <div class="borderLayer">\
+          <div class="paddingLayer">\
+            <div class="content">\
+              <div class="valign">\
+                <span id="rtr-s-Button_2_0">Back</span>\
+              </div>\
+            </div>\
+          </div>\
+        </div>\
+      </div>\
+      </div>\
+\
+      </div>\
+      <div id="loadMark"></div>\
+    </div>  \
+</div>\
+';
+document.getElementById("chromeTransfer").innerHTML = content;

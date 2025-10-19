@@ -1,0 +1,495 @@
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c > #backgroundBox {
+  position: absolute;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c > #alignmentBox {
+  position: relative;
+  max-width: 440.0px;
+  max-height: 956.0px;
+  width: 100%;
+  height: 100%;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 {
+  position: absolute;
+  width: 382.4999999999998px;
+  min-height: 306.2952086553323px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Roboto_32.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 > .backgroundLayer {
+  border-top-left-radius: 10.0px;
+  border-top-right-radius: 10.0px;
+  border-bottom-right-radius: 10.0px;
+  border-bottom-left-radius: 10.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 > .backgroundLayer > .colorLayer {
+  background-color: #FFFFFF;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 > .borderLayer {
+  border-top-width: 4.0px;
+  border-top-style: solid;
+  border-top-color: #7AA6A1;
+  border-right-width: 4.0px;
+  border-right-style: solid;
+  border-right-color: #7AA6A1;
+  border-bottom-width: 4.0px;
+  border-bottom-style: solid;
+  border-bottom-color: #7AA6A1;
+  border-left-width: 4.0px;
+  border-left-style: solid;
+  border-left-color: #7AA6A1;
+  border-top-left-radius: 10.0px;
+  border-top-right-radius: 10.0px;
+  border-bottom-right-radius: 10.0px;
+  border-bottom-left-radius: 10.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 > .backgroundLayer {
+  border-top-left-radius: 10.0px;
+  border-top-right-radius: 10.0px;
+  border-bottom-right-radius: 10.0px;
+  border-bottom-left-radius: 10.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 .valign {
+  vertical-align: middle;
+  text-align: center;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 span {
+  color: #FFFFFF;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Roboto_32.0.0_google',Arial;
+  font-size: 12.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_2 span#rtr-s-Button_2_0 {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-family: 'Roboto_32.0.0_google',Arial;
+  font-size: 12.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_1 {
+  position: absolute;
+  width: 279.0000000000002px;
+  min-height: 97.99999999999997px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_1 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_1 .valign {
+  vertical-align: top;
+  text-align: center;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_1 span {
+  color: #000000;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_1 span#rtr-s-Text_1_0 {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_4 {
+  position: absolute;
+  width: 330.0px;
+  min-height: 190.0px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_4 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_4 .valign {
+  vertical-align: top;
+  text-align: center;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_4 span {
+  color: #000000;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 15.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_4 span#rtr-s-Text_4_0 {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 15.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Path_23 {
+  position: absolute;
+  width: 84.91849547624577px;
+  height: 79.9437131245835px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_2 {
+  position: absolute;
+  width: 279.0000000000002px;
+  min-height: 97.99999999999997px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_2 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_2 .valign {
+  vertical-align: top;
+  text-align: left;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_2 span {
+  color: #000000;
+  text-align: left;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_2 span#rtr-s-Text_2_0 {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_3 {
+  position: absolute;
+  width: 322.0px;
+  min-height: 114.0px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_3 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_3 .valign {
+  vertical-align: top;
+  text-align: left;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_3 span {
+  color: #000000;
+  text-align: left;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 700;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_3 span#rtr-s-Text_3_0 {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 700;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_3 span#rtr-s-Text_3_1 {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 21.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_5 {
+  position: absolute;
+  width: 357.25000000000006px;
+  min-height: 108.0px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_5 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_5 .valign {
+  vertical-align: top;
+  text-align: left;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_5 span {
+  color: #666666;
+  text-align: left;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 15.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_5 span#rtr-s-Text_5_0 {
+  color: #666666;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 15.0pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Path_14 {
+  position: absolute;
+  width: 25.499999999999204px;
+  height: 33.151468315301365px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_6 {
+  position: absolute;
+  width: 61.000000000000185px;
+  min-height: 29.0px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_6 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_6 .valign {
+  vertical-align: top;
+  text-align: left;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_6 span {
+  color: #8BC34A;
+  text-align: left;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 13.5pt;
+  font-weight: 700;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Text_6 span#rtr-s-Text_6_0 {
+  color: #8BC34A;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 13.5pt;
+  font-weight: 700;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 {
+  position: absolute;
+  width: 318.0000000000007px;
+  min-height: 55.98918083462138px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 > .backgroundLayer {
+  border-top-left-radius: 17.0px;
+  border-top-right-radius: 17.0px;
+  border-bottom-right-radius: 17.0px;
+  border-bottom-left-radius: 17.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 > .backgroundLayer > .colorLayer {
+  background-color: #1C355E;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 > .borderLayer {
+  border-top-left-radius: 17.0px;
+  border-top-right-radius: 17.0px;
+  border-bottom-right-radius: 17.0px;
+  border-bottom-left-radius: 17.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 > .backgroundLayer {
+  border-top-left-radius: 17.0px;
+  border-top-right-radius: 17.0px;
+  border-bottom-right-radius: 17.0px;
+  border-bottom-left-radius: 17.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 .valign {
+  vertical-align: middle;
+  text-align: center;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 span {
+  color: #FFFFFF;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 19.5pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_1 span#rtr-s-Button_1_0 {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 19.5pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 {
+  position: absolute;
+  width: 320.0000000000007px;
+  min-height: 57.98918083462138px;
+  -webkit-transform: rotate(0.0deg);
+  -moz-transform: rotate(0.0deg);
+  transform: rotate(0.0deg);
+  border-left-width: 0px;
+  border-bottom-width: 0px;
+  border-right-width: 0px;
+  border-top-width: 0px;
+  font-size: 0pt;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 > .backgroundLayer {
+  border-top-left-radius: 17.0px;
+  border-top-right-radius: 17.0px;
+  border-bottom-right-radius: 17.0px;
+  border-bottom-left-radius: 17.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 > .borderLayer {
+  border-top-width: 1.0px;
+  border-top-style: solid;
+  border-top-color: #1C355E;
+  border-right-width: 1.0px;
+  border-right-style: solid;
+  border-right-color: #1C355E;
+  border-bottom-width: 1.0px;
+  border-bottom-style: solid;
+  border-bottom-color: #1C355E;
+  border-left-width: 1.0px;
+  border-left-style: solid;
+  border-left-color: #1C355E;
+  border-top-left-radius: 17.0px;
+  border-top-right-radius: 17.0px;
+  border-bottom-right-radius: 17.0px;
+  border-bottom-left-radius: 17.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 > .backgroundLayer {
+  border-top-left-radius: 17.0px;
+  border-top-right-radius: 17.0px;
+  border-bottom-right-radius: 17.0px;
+  border-bottom-left-radius: 17.0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 .paddingLayer {
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 .valign {
+  vertical-align: middle;
+  text-align: center;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 span {
+  color: #000000;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 19.5pt;
+  font-weight: 400;
+  text-transform: none;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c #s-Button_3 span#rtr-s-Button_3_0 {
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Nunito Sans_19.0.0_google',Arial;
+  font-size: 19.5pt;
+  font-weight: 400;
+  text-transform: none;
+}
+.devMobile #jim-container .ui-page {
+  overflow-x: hidden;
+}
+.non_jim_mobile #simulation {
+  overflow-x: hidden;
+}
+.web #simulation {
+  overflow-x: hidden;
+}
+#s-824c3f9c-33af-468f-9184-53ef89c8a25c > #loadMark {
+  width: 1px;
+  visibility: hidden;
+  display: none;
+}
